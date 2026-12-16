@@ -113,7 +113,15 @@ const BUY = {
 };
 BUY.hx15 = [['Reliance Digital (₹1,92,490, listed in stock)','https://www.reliancedigital.in/product/hp-omen-15-hyperx-15-ga0005tx-gaming-laptop-14th-gen-intel-core-i7-14650hx24-gb1-tb-ssd8-gb-nvidia-geforce-rtx-5060windows-11-homems-office-home-202425k-389-cm-153-inch-shadow-black-black-chrome-logo-mmw0sy-9988279'],['Flipkart (₹1,76,990 after offers)','https://www.flipkart.com/hp-hyperx-omen-intel-core-i7-14th-gen-14650-hx-24-gb-1-tb-ssd-windows-11-home-8-gb-graphics-nvidia-geforce-rtx-5060-15ga0005tx-gaming-laptop/p/itm0eff8c6ef94a7'],['Vijay Sales (₹1,99,490, out of stock)','https://www.vijaysales.com/p/258691/hp-hyperx-omen-gaming-laptop-14th-gen-intel-core-i7-24gb-ram-1tb-ssd-15-3-inch-38-86-cm-diagonal-2-5k-display-8gb-nvidia-geforce-rtx-5060-graphics-windows-11-15-ga0005tx'],['HP India (₹2,11,499)','https://www.hp.com/in-en/shop/listings/laptops?formfactor=notebook&graphics=nvidia-geforce-rtx-5060&segment=gaming']];
 // Product / review photos from the web (credit shown on each). Sister models are labelled as such.
-const WEB = {};
+const WEB = {
+  legion:{s:'img/web_legion.webp', n:'Legion 5 15IRX10 · photo from Laptops Explained'},
+  aw5060:{s:'img/web_aw.jpg', n:'Alienware 16 Aurora · photo from Tom’s Hardware'},
+  aw5050:{s:'img/web_aw.jpg', n:'Alienware 16 Aurora (same body) · Tom’s Hardware'},
+  omen:{s:'img/web_omen.jpg', n:'OMEN 16 Slim (sister model) · photo from TechRadar'},
+  loq:{s:'img/web_loq.webp', n:'LOQ 15 · photo from PCWorld'},
+  hx15:{s:'img/web_hx15.jpg', n:'HyperX OMEN 15 · photo from Digit'},
+  phn:{s:'img/web_phn.jpg', n:'Predator Helios Neo 16S AI · photo from PC Gamer'}
+};
 const MAT = {legion:'Aluminium lid, plastic base', aw5060:'Aluminium + plastic (reviews differ)', aw5050:'Aluminium + plastic (reviews differ)', omen:'Mostly plastic', loq:'All plastic (PC-ABS)', hx15:'Aluminium lid, plastic body, flexy', phn:'Not confirmed (slim, reviews say well built)'};
 L.forEach(l => { l.web = WEB[l.id]; l._mat = MAT[l.id]; });
 BUY.phn = [['Smartprix: compare Flipkart, Croma, Amazon (all out of stock there)','https://www.smartprix.com/laptops/acer-predator-helios-neo16s-ai-phn16s-71-ppd1vfujbmbl'],['Price history (Flipkart ₹2,11,013 on 15 Dec)','https://pricehistory.app/p/acer-predator-helios-neo-16s-ai-intel-57YQiHyp'],['Launch details (₹1,74,999 on Amazon at launch)','https://techstoriesindia.in/2025/07/acer-predator-helios-neo-16s-phn16s-71-amazon-india-price-specs/']];
