@@ -29,35 +29,35 @@ const L = [
 // Photos, build notes and reviews. build = my 0-10 estimate from written reviews (not a lab score).
 const YT = 'https://www.youtube.com/watch?v=';
 const INFO = {
-  legion: {img:null, imgNote:'No photo for this one', build:7.5,
-    buildText:'Material: aluminium lid over a plastic base (PC-ABS). One review says the plastic is on both top and bottom, and the full-aluminium look is on the OLED version, so confirm the lid in store. Reviewers call it rigid with little flex, but it does not feel like a metal laptop and it shows fingerprints. Easy to open and service.',
-    pros:['Full 115 W graphics','Comfortable keyboard','Easy to service','1 TB and Office included'], cons:['Fans get loud while gaming','Screen is only ~300 nits IPS'],
-    verdict:'The most recommended RTX 5060 laptop under ₹2 L in the guides I found.',
-    yt:{main:{t:'Lenovo Legion 5 RTX 5060 + i7-13650HX in 2026', u:YT+'hVaM01806to', n:'Same processor and GPU as this one.'}, alt:{t:'The Gaming Laptop I’d Actually Buy in 2026 – Legion 5i Review', u:YT+'OgzIV-VAVq4'}},
+  legion: {img:null, imgNote:'No photo', build:7.5,
+    buildText:'Aluminium lid, plastic (PC-ABS) base. Little flex.',
+    pros:['115 W GPU','1 TB, Office included','Easy to service'], cons:['Loud fans','~300 nits screen'],
+    verdict:'Top pick in RTX 5060 guides under ₹2 L.',
+    yt:{main:{t:'Lenovo Legion 5 RTX 5060 + i7-13650HX in 2026', u:YT+'hVaM01806to', n:'Same CPU, GPU.'}, alt:{t:'The Gaming Laptop I’d Actually Buy in 2026 – Legion 5i Review', u:YT+'OgzIV-VAVq4'}},
     read:[['Notebookcheck review (RTX 5070 version, same chassis)','https://www.notebookcheck.net/Lenovo-Legion-5-15IRX10-gaming-laptop-review-Brilliant-OLED-and-RTX-5070-for-EUR1-499-approx-1-742.1147338.0.html'],['Notebookcheck: “best mainstream gamer”','https://www.notebookcheck.net/The-best-mainstream-gamer-in-2025-Lenovo-Legion-5-15-Laptop-Review.1047975.0.html']]},
-  aw5060: {img:'img/aw5060.jpg', imgNote:'Store photo (price tag)', build:7.5,
-    buildText:'Material: reviews disagree. One says anodised aluminium top and bottom (all-metal feel), another says aluminium mixed with good plastic on the lid and deck. Either way it is the most metal here, a step up from Dell G-series and below the Alienware x16. Sturdy, no flex reported.',
-    pros:['Sturdy build','Great thermals','96 Wh battery, long life','32 GB RAM and sharp 2.5K screen'], cons:['Graphics held to ~80 W','Heavy (~2.5 kg)','Extreme fan mode is loud'],
-    verdict:'Tom’s Hardware: “long on endurance, short on performance”. 91mobiles: “great thermals, good performance”.',
-    yt:{main:{t:'Alienware 16 Aurora AC16250 RTX 5060 Review: Best Premium Gaming Laptop?', u:YT+'WoM7Vj5Sdh0', n:'Exact RTX 5060 model.'}, alt:{t:'Alienware’s Cheapest Gaming Laptop has a Big Flaw – Aurora 16 Review', u:YT+'l_S0M_cb0Ao', n:'The critical view. Watch this too.'}},
+  aw5060: {img:'img/aw5060.jpg', imgNote:'Store photo', build:7.5,
+    buildText:'Aluminium + plastic (reviews differ). No flex reported.',
+    pros:['96 Wh battery','32 GB RAM','2560×1600 screen'], cons:['80 W GPU','2.5 kg','Loud in Extreme mode'],
+    verdict:'Tom’s Hardware: long on endurance, short on performance.',
+    yt:{main:{t:'Alienware 16 Aurora AC16250 RTX 5060 Review: Best Premium Gaming Laptop?', u:YT+'WoM7Vj5Sdh0', n:'Same model.'}, alt:{t:'Alienware’s Cheapest Gaming Laptop has a Big Flaw – Aurora 16 Review', u:YT+'l_S0M_cb0Ao', n:'Critical view.'}},
     read:[['Tom’s Hardware review','https://www.tomshardware.com/laptops/gaming-laptops/alienware-16-aurora-review'],['91mobiles review (India)','https://www.91mobiles.com/reviews/dell-alienware-16-aurora-ac16250-review/']]},
-  omen: {img:'img/omen.jpg', imgNote:'Store photo (tag + keyboard)', build:6.5,
-    buildText:'Material: mostly plastic. The only review of the OMEN 16 (am series) says the whole body is plastic but stable, with a slight dip in the lid under pressure. Notebookcheck says HP moved from an aluminium base to all plastic, so the deck flexes a little. Some sites claim an aluminium lid, but I couldn’t confirm it for this model.',
-    pros:['Cool, quiet in Performance mode','Good battery life for a gaming laptop','24 GB RAM'], cons:['Graphics capped at 80 W','One RAM stick (slower)','Keyboard has 4 RGB zones, not per-key','“Slim” is not that slim'],
-    verdict:'TechRadar: a good budget pick if the price is right, not very portable. Reviews are of the Omen 16 Slim, so check the exact model.',
-    yt:{main:{t:'HP OMEN RTX 5060 + INTEL CORE ULTRA 7 255H', u:YT+'FdAWLQRfIM0', n:'Matches the chip on the tag.'}, alt:{t:'2025 OMEN 16 Slim Review', u:YT+'EefczWJitEE'}},
+  omen: {img:'img/omen.jpg', imgNote:'Store photo', build:6.5,
+    buildText:'Mostly plastic. Slight lid dip, deck flex.',
+    pros:['83 Wh battery','24 GB RAM','165 Hz screen'], cons:['80 W GPU (unconfirmed)','1 RAM stick','4-zone RGB keyboard'],
+    verdict:'TechRadar: good if the price is right, not portable. Tested the OMEN 16 Slim.',
+    yt:{main:{t:'HP OMEN RTX 5060 + INTEL CORE ULTRA 7 255H', u:YT+'FdAWLQRfIM0', n:'Same CPU.'}, alt:{t:'2025 OMEN 16 Slim Review', u:YT+'EefczWJitEE'}},
     read:[['TechRadar: Omen 16 Slim review','https://www.techradar.com/computing/gaming-laptops/hp-omen-16-slim'],['Notebookcheck: Omen 16 review','https://www.notebookcheck.net/The-best-budget-gamer-HP-Omen-16-laptop-review.1135455.0.html']]},
-  loq: {img:'img/loq.jpg', imgNote:'Store photo (price tag)', build:6.5,
-    buildText:'Material: all plastic (PC-ABS), lid included. Reviewers still call it sturdy for daily use, with a solid base and a lid better than expected for a budget model. Keyboard is liked.',
-    pros:['Strong 100–115 W graphics','Good keyboard','Great value when cheaper'], cons:['Only 512 GB here','Small 60 Wh battery','Heavy for its class','Reviews flag “one hidden flaw”'],
-    verdict:'LaptopMedia: “huge value, one hidden flaw”. PCWorld: “a speedy budget laptop with one big flaw”. At ₹1.80 L the value is gone.',
-    yt:{main:{t:'LENOVO LOQ RTX 5060 + Ryzen 7 250 in 2026', u:YT+'wruKf6SW6po', n:'Exact chip match.'}, alt:{t:'LOQ 15 Review – A HUGE Late 2025 Update w/ RTX 5060', u:YT+'JcUQZQFTWhA'}},
+  loq: {img:'img/loq.jpg', imgNote:'Store photo', build:6.5,
+    buildText:'All plastic (PC-ABS). Solid base.',
+    pros:['100–115 W GPU','144 Hz screen'], cons:['512 GB','60 Wh battery','2.4 kg'],
+    verdict:'LaptopMedia: huge value, one hidden flaw. PCWorld: one big flaw.',
+    yt:{main:{t:'LENOVO LOQ RTX 5060 + Ryzen 7 250 in 2026', u:YT+'wruKf6SW6po', n:'Same CPU.'}, alt:{t:'LOQ 15 Review – A HUGE Late 2025 Update w/ RTX 5060', u:YT+'JcUQZQFTWhA'}},
     read:[['LaptopMedia review','https://laptopmedia.com/review/lenovo-loq-15-gen-10-15ahp10-review-huge-value-one-hidden-flaw/'],['PCWorld review','https://www.pcworld.com/article/2934656/lenovo-loq-15-review-3.html']]},
-  aw5050: {img:'img/aw5050.jpg', imgNote:'Store photo (price tag)', build:7.5,
-    buildText:'Same chassis as the Dell RTX 5060 version: aluminium-and-plastic mix (reviews disagree on how much metal). Sturdy.',
-    pros:['Sturdy build','96 Wh battery','Lowest price here'], cons:['RTX 5050 is the weakest card','Heavy','Reports of sluggish everyday use'],
-    verdict:'Reviewers call it the “budget Alienware”. Only ₹11,000 less than the RTX 5060 version.',
-    yt:{main:{t:'Dell Alienware Aurora 16 RTX 5050 Review', u:YT+'Dl7-GYwoFLw', n:'Exact RTX 5050 model.'}, alt:{t:'Alienware 16 Aurora Gaming Laptop (2025) Review: A Top Contender!', u:YT+'XSdFBkQNKEU'}},
+  aw5050: {img:'img/aw5050.jpg', imgNote:'Store photo', build:7.5,
+    buildText:'Same chassis as AW 16 (RTX 5060).',
+    pros:['96 Wh battery','Lowest price','1 TB'], cons:['RTX 5050 (2560 CUDA cores)','2.5 kg'],
+    verdict:'Budget Alienware. ₹11,000 below the RTX 5060 version.',
+    yt:{main:{t:'Dell Alienware Aurora 16 RTX 5050 Review', u:YT+'Dl7-GYwoFLw', n:'Same model.'}, alt:{t:'Alienware 16 Aurora Gaming Laptop (2025) Review: A Top Contender!', u:YT+'XSdFBkQNKEU'}},
     read:[['Tom’s Hardware review (Aurora 16)','https://www.tomshardware.com/laptops/gaming-laptops/alienware-16-aurora-review']]}
 };
 
@@ -91,17 +91,17 @@ const M = [
   ['Body','Build quality (my est. /10)','build',v=>v+' / 10','hi'],
   ['Software','Windows / Office','os',v=>v,null]
 ];
-INFO.hx15 = {img:null, imgNote:'No photo for this one', build:5.5,
-  buildText:'Material: aluminium lid, plastic everywhere else. Tom’s Hardware calls it “obvious cost-cutting” and says it flexes with minimal effort, twisting corner to corner. Another review says the middle of the keyboard tray bends while typing. LaptopMedia found the lid and deck flex under pressure but is fine for daily use.',
-  pros:['Sharpest, brightest screen here: 2.5K, 180 Hz, 500 nits','Strongest CPU on paper (16 cores, 24 threads)','24 GB RAM and 1 TB'], cons:['Flexy plastic body (lid is aluminium)','GPU power varies from 55 to 115 W by config, so confirm it','Real price is ₹1.77 L to ₹2.1 L, not the ₹1.5 L launch price'],
-  verdict:'Digit’s review tested the RTX 5050 version and called it “strong foundations, but pricey”. Tom’s Hardware: strong gaming performance, but obvious cost-cutting. A Polish reviewer tested the 115 W RTX 5060 version.',
-  yt:{main:{t:'HP HyperX Omen RTX 5060 + i7-14650HX', u:YT+'uwK1ToTKTdc', n:'Same chip and GPU. Not the AMD version.'}, alt:{t:'HP OMEN : RTX 5060 + i7 14th Gen 14650HX – New 15 Games Tested', u:YT+'_ZBVzUt0PkE'}},
+INFO.hx15 = {img:null, imgNote:'No photo', build:5.5,
+  buildText:'Aluminium lid, plastic base. Flexes under light force.',
+  pros:['2560×1600, 180 Hz, 500 nits','16 cores, 24 threads','24 GB RAM, 1 TB'], cons:['Flexy body','GPU 55–115 W by version','Price ₹1.77–2.1 L'],
+  verdict:'Tom’s Hardware: strong performance, obvious cost-cutting. Digit tested the RTX 5050 version.',
+  yt:{main:{t:'HP HyperX Omen RTX 5060 + i7-14650HX', u:YT+'uwK1ToTKTdc', n:'Same CPU, GPU.'}, alt:{t:'HP OMEN : RTX 5060 + i7 14th Gen 14650HX – New 15 Games Tested', u:YT+'_ZBVzUt0PkE'}},
   read:[['Tom’s Hardware: HyperX Omen 15 review','https://www.tomshardware.com/laptops/gaming-laptops/hyperx-omen-15-review'],['Digit review (RTX 5050 version)','https://www.digit.in/reviews/laptops/hp-hyperx-omen-15-ga0028tx-review-strong-foundations-but-pricey.html'],['Business Standard: launch details','https://www.business-standard.com/technology/gadgets/hp-launches-hyperx-omen-15-gaming-laptop-with-nvidia-rtx-5060-price-specs-126012700477_1.html']]};
-INFO.phn = {img:null, imgNote:'No photo for this one', build:7,
-  buildText:'Material not confirmed. Reviewers call it very well built and one of the thinnest 16-inch gaming bodies (about 18.9 mm), so expect a slim, light chassis. I found no test of flex or lid strength.',
-  pros:['OLED screen, praised by reviewers','Strong 20-core CPU','Slim and light (~2.3 kg)','RTX 5060 measured near 115 W in one review'], cons:['Fans loud in turbo mode','Battery modest, size not found','Some bloatware, no webcam shutter','Price unclear: ₹1.57 L to ₹2.11 L, mostly out of stock'],
-  verdict:'LaptopMedia: “OLED stunner, performance underdog”. One 2025 review measured the 5060 at a healthy 115 W. Reviews also cover the Ultra 9 and RTX 5050 versions, so check the model.',
-  yt:{main:{t:'ACER PREDATOR HELIOS NEO 16S AI RTX 5060 + ULTRA 7 255HX', u:YT+'S1TgMGHYvRk', n:'Same chip and GPU.'}, alt:{t:'Acer Helios Neo 16S – Thin & Premium, But at What Cost?', u:YT+'tgmL9hPDf00'}},
+INFO.phn = {img:null, imgNote:'No photo', build:7,
+  buildText:'Material not confirmed. 18.9 mm thick, 2.3 kg.',
+  pros:['OLED screen','20 cores','115 W GPU','2.3 kg, 76 Wh'], cons:['Loud in turbo mode','Price ₹1.57–2.11 L','Out of stock'],
+  verdict:'LaptopMedia: OLED stunner, performance underdog. RTX 5060 measured at 115 W.',
+  yt:{main:{t:'ACER PREDATOR HELIOS NEO 16S AI RTX 5060 + ULTRA 7 255HX', u:YT+'S1TgMGHYvRk', n:'Same CPU, GPU.'}, alt:{t:'Acer Helios Neo 16S – Thin & Premium, But at What Cost?', u:YT+'tgmL9hPDf00'}},
   read:[['LaptopMedia review','https://laptopmedia.com/review/acer-predator-helios-neo-16s-ai-phn16s-71-review-oled-stunner-performance-underdog/'],['Notebookcheck: Helios Neo 16S AI (RTX 5060)','https://www.notebookcheck.net/Acer-Predator-Helios-Neo-16S-AI-PHN16S-71-RTX-5060.1188572.0.html']]};
 const R = 'https://www.reliancedigital.in/product/';
 const BUY = {
@@ -118,16 +118,16 @@ const MAT = {legion:'Aluminium lid, plastic base', aw5060:'Aluminium + plastic (
 L.forEach(l => { l.web = WEB[l.id]; l._mat = MAT[l.id]; });
 BUY.phn = [['Smartprix: compare Flipkart, Croma, Amazon (all out of stock there)','https://www.smartprix.com/laptops/acer-predator-helios-neo16s-ai-phn16s-71-ppd1vfujbmbl'],['Price history (Flipkart ₹2,11,013 on 15 Dec)','https://pricehistory.app/p/acer-predator-helios-neo-16s-ai-intel-57YQiHyp'],['Launch details (₹1,74,999 on Amazon at launch)','https://techstoriesindia.in/2025/07/acer-predator-helios-neo-16s-phn16s-71-amazon-india-price-specs/']];
 
-// Availability, from listings seen in search results on 16 Dec 2026. Live stock was not checked on the retailer pages.
+// Availability, from search results on 16 Dec 2026. Live stock not checked.
 const AVAIL = {
-  legion:{k:'ok', t:'Listed at 3 sites', d:'Reliance Digital (the store you visited), Amazon.in and Flipkart all had a listing.'},
-  aw5060:{k:'ok', t:'Listed at 3 sites', d:'Reliance Digital, Dell India and Amazon.in all had a listing.'},
-  omen:{k:'ok', t:'Listed at 4 sites', d:'Reliance Digital, HP India, Vijay Sales and Amazon.in all had a listing.'},
-  loq:{k:'ok', t:'Listed at 3 sites', d:'Lenovo India, Amazon.in and Flipkart had a listing. The 1 TB version (83JE01F0IN) was out of stock on Amazon.in.'},
-  aw5050:{k:'part', t:'Listed at 2 sites', d:'Reliance Digital and Flipkart had a listing. Vijay Sales showed it out of stock.'},
-  hx15:{k:'part', t:'Listed at 2 sites', d:'Reliance Digital (shown in stock) and Flipkart had a listing. Vijay Sales showed it out of stock.'},
-  phn:{k:'none', t:'Out of stock on every listing found', d:'Flipkart, Croma and Amazon.in all showed it out of stock, and it was not seen in a shop. I could not confirm it is still being made, so ask a shop before you plan around it.'}
+  legion:{k:'ok', t:'Listed at 3 sites', d:'Reliance, Amazon.in, Flipkart.'},
+  aw5060:{k:'ok', t:'Listed at 3 sites', d:'Reliance, Dell India, Amazon.in.'},
+  omen:{k:'ok', t:'Listed at 4 sites', d:'Reliance, HP India, Vijay Sales, Amazon.in.'},
+  loq:{k:'ok', t:'Listed at 3 sites', d:'Lenovo India, Amazon.in, Flipkart. 1 TB version (83JE01F0IN) out of stock on Amazon.in.'},
+  aw5050:{k:'part', t:'Listed at 2 sites', d:'Reliance, Flipkart. Out of stock at Vijay Sales.'},
+  hx15:{k:'part', t:'Listed at 2 sites', d:'Reliance (in stock), Flipkart. Out of stock at Vijay Sales.'},
+  phn:{k:'none', t:'Out of stock everywhere found', d:'Flipkart, Croma, Amazon.in: out of stock. Not seen in shops.'}
 };
-const AVAIL_NOTE = 'Based on listings seen in search results on 16 Dec 2026. I could not open the shop pages to check live stock, so open the link or call the shop before you travel.';
+const AVAIL_NOTE = 'From search results, 16 Dec 2026. Live stock not checked.';
 L.forEach(l => { l._ppp = l.price / l.speed; Object.assign(l, INFO[l.id]); l.buy = BUY[l.id]; });
 

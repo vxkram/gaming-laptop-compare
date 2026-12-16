@@ -225,15 +225,15 @@ footer{padding:36px 0 20px;color:var(--mute);font-size:13px}
   <div class="wrap hero-grid">
     <div>
       <h1>Find the right gaming laptop under ₹2 lakh</h1>
-      <p class="lede">Laptops, ranked for what you care about. Change an answer and the tag reprints.</p>
+      <p class="lede">Laptops ranked by fit.</p>
 
-      <p class="q" id="q1">Pick what you will use it for</p>
+      <p class="q" id="q1">Main use</p>
       <div class="chips" id="presets" role="group" aria-labelledby="q1"></div>
 
       <div class="budget">
         <div class="row"><label for="budget">Most I will pay</label><span class="amt" id="budgetAmt"></span></div>
         <input type="range" id="budget" min="140000" max="220000" step="1000" aria-describedby="budgetNote">
-        <div class="note" id="budgetNote">Laptops above this price are greyed out and left out of the ranking.</div>
+        <div class="note" id="budgetNote">Laptops above this are excluded.</div>
       </div>
 
       <details class="fine" id="fine">
@@ -250,7 +250,7 @@ footer{padding:36px 0 20px;color:var(--mute);font-size:13px}
 <main class="wrap">
   <section id="shelf-sec" aria-labelledby="h-shelf">
     <h2 id="h-shelf">The shelf</h2>
-    <p class="lede">Tap Compare on up to four laptops, then open them side by side.</p>
+    <p class="lede">Compare up to 4 side by side.</p>
     <div class="tools">
       <label>Sort by
         <select id="sort">
@@ -269,14 +269,14 @@ footer{padding:36px 0 20px;color:var(--mute);font-size:13px}
 
   <section id="charts" aria-labelledby="h-price">
     <h2 id="h-price">Price against game speed</h2>
-    <p class="lede">Higher is faster, further left is cheaper. The best deals sit in the top left. Tap a dot for details.</p>
+    <p class="lede">Up and left is better. Tap a dot for details.</p>
     <div class="panel"><div id="scatter"></div>
-      <p class="note">Game speed is my estimate from graphics power in watts (Legion 5 = 100), not a benchmark. Faded dots are over your budget.</p></div>
+      <p class="note">Game speed = my estimate from GPU watts (Legion 5 = 100). Not a benchmark. Faded = over budget.</p></div>
   </section>
 
   <section aria-labelledby="h-bars">
     <h2 id="h-bars">Any spec, ranked</h2>
-    <p class="lede">Pick a spec to see who is best. Striped bars mean we could not confirm the number.</p>
+    <p class="lede">Pick a spec. Striped = unconfirmed.</p>
     <div class="panel">
       <div class="seg" id="metricSeg" role="group" aria-label="Choose a spec"></div>
       <div id="bars"></div>
@@ -290,20 +290,18 @@ footer{padding:36px 0 20px;color:var(--mute);font-size:13px}
       <label style="font-size:14px;font-weight:600"><input type="checkbox" id="diffAll"> Show only differences</label>
     </div>
     <div class="tw"><table id="tbl"></table></div>
-    <p class="note">Green is the best of the laptops under your budget. “Unconfirmed” means the number is not published or sources disagree, so check it in the shop.</p>
+    <p class="note">Green = best within budget. Unconfirmed = not published, or sources differ.</p>
   </section>
 
   <section aria-labelledby="h-notes">
     <h2 id="h-notes">Read before you buy</h2>
     <div class="notes"><ul>
-      <li><b>Prices move daily.</b> Dell, OMEN and LOQ prices are from store tags (30 Nov to 10 Dec 2026). The others are from retailer listings and price trackers. Check the shop page before you pay.</li>
-      <li><b>Graphics power (watts)</b> decides how fast the same RTX 5060 runs. Numbers come from reviews and differ a little between sources. The OMEN 16, HyperX OMEN 15 and Predator are not confirmed.</li>
-      <li><b>OMEN 16 RAM:</b> the tag says 1 × 24 GB, which is one stick. That is slightly slower in games than two sticks.</li>
-      <li><b>HyperX OMEN 15:</b> HyperX is HP's new name for OMEN. Launch price was ₹1,49,999, but the 24 GB / 1 TB model now sells for ₹1.77 L to ₹2.1 L. I used Reliance's ₹1,92,490. Reviewers say its graphics run anywhere from 55 to 115 W.</li>
-      <li><b>Predator Helios Neo 16S AI:</b> I used the ₹1,74,999 launch price. Today it is unclear: ₹1.57 L, ₹1.75 L and ₹2.01 L listings were out of stock, and one tracker shows ₹2,11,013.</li>
-      <li><b>Core counts</b> come from chip specs as I know them. Confirm in the shop, especially the OMEN's exact chip.</li>
-      <li><b>Build scores</b> are my estimates from written reviews, not lab tests. Reviews of sister models are labelled.</li>
-      <li><b>Dell's refresh rate:</b> reviews say 120 Hz, but the tag does not say.</li>
+      <li><b>Prices:</b> Dell, OMEN, LOQ from store tags (30 Nov–10 Dec 2026). Others from listings. Prices change daily.</li>
+      <li><b>GPU watts</b> set RTX 5060 speed. Unconfirmed: OMEN 16 (80 W), LOQ (100 vs 115 W), Dell 5050.</li>
+      <li><b>OMEN 16:</b> 1 × 24 GB RAM stick (single channel).</li>
+      <li><b>HyperX OMEN 15:</b> launch ₹1,49,999. Now ₹1.77–2.1 L. Used ₹1,92,490 (Reliance). GPU 55–115 W by version.</li>
+      <li><b>Predator 16S AI:</b> launch ₹1,74,999. Listings ₹1.57 L, ₹1.75 L, ₹2.01 L out of stock. Tracker ₹2,11,013.</li>
+      <li><b>Build scores</b> and <b>game speed</b> are my estimates.</li>
     </ul></div>
   </section>
   <footer>Made to help a friend choose. Not affiliated with any shop or brand. Game speed and build scores are estimates.</footer>

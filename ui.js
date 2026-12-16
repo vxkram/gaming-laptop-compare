@@ -112,20 +112,20 @@ function renderHero() {
 function renderTag() {
   const r = ranked();
   if (!r.length) {
-    $('#hang').innerHTML = `<div class="tag"><h2 class="nm">Nothing fits</h2><p>No laptop here costs ₹${S.budget.toLocaleString('en-IN')} or less. Raise your budget to at least ${inr(Math.min(...L.map(l => l.price)))}.</p></div>`;
+    $('#hang').innerHTML = `<div class="tag"><h2 class="nm">Nothing fits</h2><p>Lowest price is ${inr(Math.min(...L.map(l => l.price)))}.</p></div>`;
     $('#next').innerHTML = ''; return;
   }
   const w = r[0], l = w.l, miss = unconfirmed(l);
   const changed = lastWinner !== l.id || lastPreset !== S.preset;
   const pinned = S.pinned.has(l.id);
   $('#hang').innerHTML = `<article class="tag ${changed && lastWinner ? 'reprint' : ''}">
-    <span class="sticker">Best fit for you</span>
+    <span class="sticker">Best fit</span>
     <div class="top"><span class="fit">${Math.round(w.s)}<small>fit out of 100</small></span></div>
     <div class="ph-wrap">${photoBox(l)}</div>
     <h2 class="nm">${esc(l.name)}</h2>
     <div class="price">${inr(l.price)}</div>
     <ul class="reasons">${reasonsFor(l).map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-    ${miss.length ? `<p class="watch"><b>Check in the shop:</b> ${esc(miss.join(', '))}.</p>` : ''}
+    ${miss.length ? `<p class="watch"><b>Confirm in store:</b> ${esc(miss.join(', '))}.</p>` : ''}
     <div class="acts"><button class="btn solid" data-act="detail" data-id="${l.id}">See details and reviews</button>
     <button class="btn pin" data-act="pin" data-id="${l.id}" aria-pressed="${pinned}">${pinned ? 'On the counter' : 'Add to compare'}</button></div>
   </article>`;
@@ -198,12 +198,12 @@ function openDetail(id, keep) {
   <div class="cnt">
     <div class="gal">${photos.length ? photos.map(p => `<button class="ph ${p.web ? 'web' : ''}" data-act="zoom" data-src="${esc(p.src)}" data-note="${esc(p.note)}" aria-label="Enlarge photo"><img src="${esc(p.src)}" alt="${esc(l.name)}"><span class="badge">${esc(p.note)}</span></button>`).join('') : `<span class="ph">${NO_PHOTO}</span>`}</div>
     <div class="acts"><button class="btn pin" data-act="pin" data-id="${id}" aria-pressed="${pinned}">${pinned ? 'On the counter' : 'Add to compare'}</button></div>
-    ${miss.length ? `<p class="watch" style="margin-top:12px"><b>Check in the shop:</b> ${esc(miss.join(', '))}.</p>` : ''}
-    <h4 class="sec">What it is made of</h4>
+    ${miss.length ? `<p class="watch" style="margin-top:12px"><b>Confirm in store:</b> ${esc(miss.join(', '))}.</p>` : ''}
+    <h4 class="sec">Build</h4>
     <p style="margin:0">${esc(l.buildText)}</p>
-    <p class="note">Build score ${l.build} of 10 (my estimate from reviews).</p>
+    <p class="note">Build ${l.build}/10 (my estimate).</p>
     <div class="pc"><div class="good"><h4>Good</h4><ul>${l.pros.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div><div class="bad"><h4>Not so good</h4><ul>${l.cons.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div></div>
-    <p><b>What reviewers say:</b> ${esc(l.verdict)}</p>
+    <p><b>Reviews:</b> ${esc(l.verdict)}</p>
     <h4 class="sec">Watch a review</h4>
     <div class="links">
       <a class="yt" href="${esc(l.yt.main.u)}" target="_blank" rel="noopener noreferrer">Best match: ${esc(l.yt.main.t)}${l.yt.main.n ? `<small>${esc(l.yt.main.n)}</small>` : ''}</a>
@@ -215,7 +215,7 @@ function openDetail(id, keep) {
     <span class="stock ${AVAIL[l.id].k}">${esc(AVAIL[l.id].t)}</span>
     <p class="stockd">${esc(AVAIL[l.id].d)}</p><p class="stockn">${esc(AVAIL_NOTE)}</p>
     <div class="links">${l.buy.map(b => `<a class="buy" href="${esc(b[1])}" target="_blank" rel="noopener noreferrer">${esc(b[0])}</a>`).join('')}</div>
-    <p class="note">Stock and prices change daily. Open the page to confirm.</p>
+    <p class="note">Prices change daily.</p>
   </div>`;
   if (!d.open) d.showModal();
 }
@@ -272,7 +272,7 @@ function openCompare() {
         <div class="legend">${ids.map(id => `<span><span class="dotc" style="background:${byId(id).c}"></span><b>${esc(byId(id).short)}</b> ${inr(byId(id).price)}</span>`).join('')}</div>
         <h4 class="sec" style="margin-top:14px">Specs won</h4>
         <div class="wins">${ids.slice().sort((a, b) => full[b] - full[a]).map(id => `<span><span class="dotc" style="background:${byId(id).c}"></span>${esc(byId(id).short)}: ${full[id]}</span>`).join('')}</div>
-        <p class="note">Counts the specs where one laptop is clearly best. More wins is not the same as a better fit for you, so check the shape on the chart.</p>
+        <p class="note">Specs where one laptop is clearly best.</p>
         <div class="share"><input id="shareUrl" readonly value="${esc(url)}" aria-label="Link to this comparison"><button class="btn solid" data-act="copylink">Copy link</button></div>
       </div>
     </div>
@@ -337,13 +337,13 @@ function renderBars() {
   const w = l => dir === 'hi' ? Math.max(6, l[key] / max * 100) : Math.max(6, min / l[key] * 100);
   $('#bars').innerHTML = known.map((l, i) => `<button class="brow ${inBudget(l) ? '' : 'over'}" data-act="detail" data-id="${l.id}"><span class="nm">${i === 0 ? '★ ' : ''}${esc(l.short)}</span><span class="bar"><i style="width:${w(l)}%;background:${l.c}"></i></span><span class="v">${esc(fmt(l[key]))}${(l.conf && l.conf[key] === 0) ? ' (unconfirmed)' : ''}</span></button>`).join('') +
     unk.map(l => `<button class="brow unk" data-act="detail" data-id="${l.id}"><span class="nm">${esc(l.short)}</span><span class="bar"></span><span class="v">not confirmed</span></button>`).join('') +
-    `<p class="note">${dir === 'lo' ? 'Lower is better. ' : ''}★ marks the best. “Unconfirmed” means the number is not published or sources disagree.</p>`;
+    `<p class="note">${dir === 'lo' ? 'Lower is better. ' : ''}★ marks the best. Striped or “unconfirmed” = not published, or sources differ.</p>`;
 }
 function renderTable() {
   const groups = ['All', ...new Set(M.map(m => m[0]))];
   $('#tabs').innerHTML = groups.map(g => `<button data-act="tab" data-k="${g}" aria-pressed="${S.tab === g}">${esc(g)}</button>`).join('');
   const ids = L.filter(inBudget).map(l => l.id);
-  $('#tbl').innerHTML = ids.length ? tableFor(ids, S.diffAll, S.tab).html : '<tbody><tr><td>No laptops inside your budget.</td></tr></tbody>';
+  $('#tbl').innerHTML = ids.length ? tableFor(ids, S.diffAll, S.tab).html : '<tbody><tr><td>None within budget.</td></tr></tbody>';
 }
 
 function renderAll() { renderHero(); renderShelf(); renderCounter(); renderScatter(); renderBars(); renderTable(); }
@@ -390,7 +390,7 @@ document.addEventListener('change', e => { if (e.target.id === 'diffCmp') { S.di
 $('#compare').addEventListener('close', () => { if (location.hash.startsWith('#compare')) history.replaceState(null, '', location.pathname + location.search); });
 
 /* ---------- start ---------- */
-$('.hero .lede').textContent = `${L.length} laptops, ranked for what you care about. Change an answer and the tag reprints.`;
+$('.hero .lede').textContent = `${L.length} laptops ranked by fit.`;
 renderAll();
 (function fromHash() {
   const m = location.hash.match(/^#compare=([\w,-]+)/);
