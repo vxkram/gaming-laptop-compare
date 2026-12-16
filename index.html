@@ -4,127 +4,323 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Gaming Laptop Compare – Interactive</title>
+<title>Gaming laptops under ₹2 lakh: pick one</title>
+<meta name="description" content="Compare RTX 5060 gaming laptops sold in India up to about ₹2 lakh. Choose what matters to you and see the best match.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0e1015;--card:#171a22;--card2:#1d212b;--line:#2a2f3b;--tx:#eceef3;--mut:#9099ab;--acc:#ff3b30;--ok:#2fd08a;--warn:#f5b73b;--blue:#5aa2ff}
+:root{
+  --paper:#E9ECEF; --card:#FFFFFF; --ink:#0F1B2D; --mute:#56627A; --line:#CBD2DC; --soft:#F4F6F8;
+  --red:#E4002B; --yellow:#FFD23F; --green:#0A6B3A; --greenbg:#DCF2E5; --blue:#1B4FD8;
+  --display:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+  --text:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.w{max-width:1120px;margin:0 auto;padding:24px 16px 70px}
-h1{margin:0;font-size:26px}h2{font-size:19px;margin:34px 0 12px}
-.mut{color:var(--mut)}.sm{font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.chip{display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;user-select:none}
-.chip.on{border-color:var(--c)}
-.chip i{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline-block}
-.chip.off{opacity:.45}
-.chip.over{text-decoration:line-through}
-.row{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
-input[type=range]{accent-color:var(--acc);width:100%}
-.sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.sl label{display:block;font-size:13px;color:var(--mut)}
-.sl b{color:var(--tx)}
-.rank{display:grid;gap:10px}
-.rk{display:grid;grid-template-columns:26px 150px 1fr 54px;gap:10px;align-items:center}
-.rk .bar{height:14px;background:#232836;border-radius:8px;overflow:hidden}
-.rk .bar i{display:block;height:100%;border-radius:8px;transition:width .3s}
-.rk.first .nm{font-weight:800}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
-.tabs button{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:9px;padding:7px 13px;cursor:pointer;font:inherit;font-size:13px}
-.tabs button.on{color:#fff;border-color:var(--acc);background:#2a1513}
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
-table{border-collapse:collapse;width:100%;min-width:720px;background:var(--card)}
-th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top}
-th{background:var(--card2);font-size:13px}
-th small{display:block;color:var(--mut);font-weight:400}
-td:first-child{color:var(--mut);font-weight:600;white-space:nowrap}
-tr.g td{background:#12141a;color:var(--acc);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
-td.best{background:rgba(47,208,138,.13);color:#9bf0c8;font-weight:700}
-td.q{color:var(--warn)}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
-.cg{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
-.m{margin:10px 0}
-.m .t{display:flex;justify-content:space-between;font-size:13px;margin-bottom:3px}
-.m .bar{height:12px;background:#232836;border-radius:7px;overflow:hidden}
-.m .bar i{display:block;height:100%;border-radius:7px;transition:width .3s}
-.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
-.tag.est{color:var(--warn);border-color:#6b5320}
-.win{border:2px solid var(--ok)}
-ul{margin:6px 0 0 18px;padding:0}
-.cg2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
-.lc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.ph{background:#0b0c10;height:230px;display:flex;align-items:center;justify-content:center}
-.phs{display:grid;gap:2px;width:100%;height:100%}
-.phs.n2{grid-template-columns:3fr 2fr}
-.phs figure{margin:0;position:relative;overflow:hidden;min-width:0}
-.phs img{width:100%;height:100%;object-fit:cover;display:block}
-.phs figure.web img{object-fit:contain;background:#fff}
-.phs figure.store img{object-position:center 35%}
-.phs figcaption{position:absolute;left:6px;bottom:6px;right:6px;background:rgba(0,0,0,.7);font-size:10.5px;padding:2px 8px;border-radius:8px;line-height:1.3}
-.noimg{color:var(--mut);text-align:center;font-size:13px;padding:16px}
-.lc .bd{padding:14px 16px 16px}
-.lc h3{margin:0 0 2px;font-size:18px}
-.lc .pr{font-size:20px;font-weight:800;margin-bottom:8px}
-.pc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
-.pc ul{font-size:13px;margin-left:16px}
-.yt{display:flex;gap:10px;align-items:center;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:8px 0;color:var(--tx);text-decoration:none;font-size:13px}
-.yt.main{border-color:#c4302b}
-.yt .play{background:#c4302b;color:#fff;border-radius:8px;padding:4px 9px;font-size:12px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--text);padding-bottom:96px}
 a{color:var(--blue)}
-.buy{display:grid;gap:6px;margin:10px 0;font-size:13px}
-.buy a{display:block;background:#14301f;border:1px solid #226b44;color:#9bf0c8;text-decoration:none;border-radius:9px;padding:8px 11px;font-weight:600}
-@media(max-width:640px){.rk{grid-template-columns:22px 110px 1fr 46px}}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.disp{font-family:var(--display);font-weight:800;line-height:1;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:6px}
+.lede{color:var(--mute);margin:0 0 20px;max-width:62ch}
+section{padding:44px 0 0}
+.btn{border:2px solid var(--ink);background:var(--card);border-radius:8px;padding:9px 14px;font-weight:600;font-size:14px;transition:transform .12s,background .12s}
+.btn:hover{background:var(--soft)}
+.btn:active{transform:translateY(1px)}
+.btn.solid{background:var(--ink);color:#fff}
+.btn.solid:hover{background:#1c2d47}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.pin[aria-pressed="true"]{background:var(--yellow);border-color:var(--ink)}
+.btn.small{padding:6px 10px;font-size:13px}
+
+/* hero */
+.hero{padding:34px 0 8px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:start}
+.hero h1{font-size:clamp(44px,7vw,84px);margin-bottom:14px}
+.hero .lede{font-size:18px;color:var(--ink);max-width:34ch}
+.q{margin:22px 0 6px;font-weight:700;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--ink);background:var(--card);border-radius:99px;padding:8px 16px;font-weight:600;font-size:15px;transition:background .12s}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chip:hover{background:var(--soft)}
+.chip[aria-pressed="true"]:hover{background:#1c2d47}
+.budget{margin-top:18px;background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:14px 16px}
+.budget .row{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+.budget .amt{font-family:var(--display);font-weight:800;font-size:30px;color:var(--red)}
+input[type=range]{width:100%;accent-color:var(--red);margin:8px 0 2px}
+details.fine{margin-top:14px}
+details.fine summary{cursor:pointer;font-weight:600;font-size:14px;padding:6px 0}
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px 18px;margin-top:6px}
+.sliders label{font-size:13px;color:var(--mute);display:block}
+.sliders b{color:var(--ink)}
+.next{margin-top:22px;border-top:2px solid var(--ink)}
+.next h3{font-size:22px;margin:12px 0 4px}
+.nrow{display:grid;grid-template-columns:30px 1fr auto auto;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 4px}
+.nrow:hover{background:rgba(255,255,255,.6)}
+.nrow .rk{font-family:var(--display);font-weight:800;font-size:24px}
+.nrow .pr{font-family:var(--display);font-weight:700;font-size:20px}
+.nrow .df{font-size:13px;color:var(--mute);min-width:44px;text-align:right}
+
+/* the hang tag: the one bold moment */
+.hang{position:relative;padding-top:46px;perspective:1200px}
+.hang:before{content:"";position:absolute;left:50%;top:0;width:2px;height:40px;background:var(--ink)}
+.tag{position:relative;background:var(--card);border:3px solid var(--ink);border-radius:6px 6px 14px 14px;padding:26px 22px 20px;transform:rotate(-1.2deg);box-shadow:8px 8px 0 var(--ink)}
+.tag:before{content:"";position:absolute;left:50%;top:10px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.tag.reprint{animation:reprint .5s ease}
+@keyframes reprint{0%{transform:rotate(-1.2deg) rotateX(75deg);opacity:.2}100%{transform:rotate(-1.2deg) rotateX(0);opacity:1}}
+.sticker{display:inline-block;background:var(--yellow);border:2px solid var(--ink);font-weight:700;font-size:13px;padding:2px 10px;border-radius:4px;transform:rotate(-2deg)}
+.tag .top{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.fit{font-family:var(--display);font-weight:800;font-size:44px;line-height:1}
+.fit small{font-family:var(--text);font-size:12px;font-weight:600;color:var(--mute);margin-left:4px}
+.ph-wrap{margin:14px 0 12px}
+.tag h2.nm{font-size:clamp(32px,4.2vw,46px);margin:0}
+.tag .price{font-family:var(--display);font-weight:800;font-size:clamp(50px,7vw,72px);color:var(--red);line-height:1;margin:6px 0 10px}
+.reasons{list-style:none;margin:0 0 10px;padding:0}
+.reasons li{padding:6px 0 6px 26px;position:relative;border-top:1px solid var(--line);font-weight:500}
+.reasons li:before{content:"";position:absolute;left:4px;top:11px;width:12px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.watch{background:#FFF6D1;border:1px dashed var(--ink);border-radius:6px;padding:8px 10px;font-size:13.5px;margin:0 0 14px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+
+/* photos */
+.ph{aspect-ratio:16/10;background:var(--soft);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:block;width:100%;padding:0;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.web img{object-fit:contain;background:#fff}
+.ph .none{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--mute);font-size:13px;padding:10px}
+.ph .none svg{display:block;margin:0 auto 6px}
+.badge{position:absolute;left:6px;bottom:6px;background:rgba(15,27,45,.82);color:#fff;font-size:10.5px;padding:2px 8px;border-radius:4px;max-width:calc(100% - 12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* shelf */
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 18px}
+.tools label{font-weight:600;font-size:14px;display:flex;gap:8px;align-items:center}
+select{font:inherit;border:2px solid var(--ink);border-radius:8px;background:var(--card);padding:7px 10px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:8px;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.card.pinned{box-shadow:5px 5px 0 var(--yellow),5px 5px 0 2px var(--ink)}
+.card.over{opacity:.55}
+.card .ph{border:0;border-bottom:2px solid var(--ink);border-radius:0}
+.card .bd{padding:14px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:27px}
+.card .price{font-family:var(--display);font-weight:800;font-size:36px;color:var(--red);line-height:1}
+.card .price small{font-family:var(--text);font-size:12px;font-weight:600;color:var(--mute);margin-left:6px}
+dl.facts{margin:0;display:grid;gap:3px}
+dl.facts div{display:grid;grid-template-columns:78px 1fr;gap:8px;font-size:14px;border-top:1px solid var(--line);padding-top:3px}
+dl.facts dt{color:var(--mute)}dl.facts dd{margin:0;font-weight:500}
+.fitbar{height:10px;background:var(--soft);border:1px solid var(--ink);border-radius:6px;overflow:hidden}
+.fitbar i{display:block;height:100%;background:var(--ink);transition:width .35s}
+.fitlab{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;margin-top:auto}
+.card .acts{margin-top:4px}
+
+/* counter */
+.counter{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;z-index:20;transform:translateY(110%);transition:transform .25s}
+.counter.on{transform:none}
+.counter .in{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.counter .lab{font-family:var(--display);font-weight:700;font-size:22px}
+.counter .its{display:flex;gap:8px;flex-wrap:wrap;flex:1}
+.pill{background:#fff;color:var(--ink);border-radius:99px;padding:4px 6px 4px 12px;font-weight:600;font-size:14px;display:flex;gap:6px;align-items:center}
+.pill button{border:0;background:var(--soft);border-radius:50%;width:22px;height:22px;line-height:1;font-weight:700}
+.counter .btn{border-color:#fff}
+.counter .btn.go{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+.counter .btn.ghost{background:transparent;color:#fff}
+
+/* charts */
+.panel{background:var(--card);border:2px solid var(--ink);border-radius:8px;padding:16px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.seg button{border:2px solid var(--ink);background:var(--card);border-radius:6px;padding:5px 11px;font-size:13px;font-weight:600}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.brow{display:grid;grid-template-columns:150px 1fr 110px;gap:10px;align-items:center;margin:7px 0;font-size:14px;background:none;border:0;width:100%;text-align:left;padding:0}
+.brow:hover .nm{text-decoration:underline}
+.brow .bar{height:20px;background:var(--soft);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.brow .bar i{display:block;height:100%;border-right:2px solid var(--ink);transition:width .35s}
+.brow .nm{font-weight:600}
+.brow .v{font-weight:600;text-align:right}
+.brow.over{opacity:.5}
+.brow.unk .bar{background:repeating-linear-gradient(45deg,var(--soft),var(--soft) 6px,#E3E8EE 6px,#E3E8EE 12px)}
+.brow.unk .v{color:var(--mute);font-weight:500}
+svg text{font-family:var(--text)}
+.scatter{width:100%;height:auto;display:block}
+.dot{cursor:pointer}
+.dot:hover circle,.dot:focus circle{stroke-width:4}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+
+/* tables */
+.tw{overflow-x:auto;border:2px solid var(--ink);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+thead th{background:var(--soft);font-family:var(--display);font-size:19px;font-weight:700;position:sticky;top:0}
+thead th small{display:block;font-family:var(--text);font-weight:500;font-size:12px;color:var(--mute)}
+tbody th{font-weight:600;color:var(--mute);width:170px;background:#fff}
+tr.g th{background:var(--soft);color:var(--ink);font-family:var(--display);font-size:18px}
+td.best{background:var(--greenbg);color:var(--green);font-weight:700}
+td.q{color:#8A5A00}
+td.q:after{content:" ?"}
+.dotc{display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);margin-right:6px;vertical-align:-1px}
+.tabrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+
+/* dialogs */
+dialog{border:3px solid var(--ink);padding:0;background:var(--card);color:var(--ink);border-radius:10px;max-width:none}
+dialog::backdrop{background:rgba(15,27,45,.62)}
+dialog.drawer{position:fixed;inset:0 0 0 auto;margin:0;height:100dvh;max-height:none;width:min(540px,100vw);border-radius:0;border-width:0 0 0 3px}
+dialog.drawer[open]{animation:slide .25s ease}
+@keyframes slide{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+dialog.wide{width:min(1120px,96vw);max-height:94dvh;margin:auto}
+dialog .head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px;border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--card);z-index:2}
+dialog .head h2{font-size:34px;margin:0}
+dialog .cnt{padding:18px 20px 26px}
+.x{border:2px solid var(--ink);background:#fff;border-radius:50%;width:36px;height:36px;font-size:20px;line-height:1;font-weight:700;flex:none}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:14px}
+.gal .ph{cursor:zoom-in}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+.pc h4{margin:0 0 4px;font-family:var(--display);font-size:22px}
+.pc ul{margin:0;padding-left:18px;font-size:14px}
+.pc .good h4{color:var(--green)}.pc .bad h4{color:var(--red)}
+.links{display:grid;gap:7px;margin:8px 0 16px}
+.links a{display:block;border:2px solid var(--ink);border-radius:8px;padding:9px 12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;background:var(--card)}
+.links a:hover{background:var(--soft)}
+.links a.buy{background:var(--greenbg);border-color:var(--green);color:var(--green)}
+.links a.yt{border-color:var(--red)}
+.links a small{display:block;font-weight:400;color:var(--mute)}
+h4.sec{font-family:var(--display);font-size:24px;margin:18px 0 6px}
+.cmp-top{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:20px;align-items:center;margin-bottom:18px}
+.wins{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.wins span{border:2px solid var(--ink);border-radius:99px;padding:4px 12px;font-weight:600;font-size:14px}
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.share input{flex:1;min-width:200px;border:2px solid var(--ink);border-radius:8px;padding:8px 10px;font:inherit;font-size:13px}
+dialog.lb{background:#000;border:0;width:min(1000px,96vw);padding:8px;border-radius:8px}
+dialog.lb img{width:100%;max-height:86dvh;object-fit:contain;display:block}
+dialog.lb p{color:#fff;margin:6px 4px 2px;font-size:13px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px}
+
+/* notes */
+.notes{background:var(--card);border:2px solid var(--ink);border-radius:8px;padding:14px 18px}
+.notes li{margin:6px 0}
+footer{padding:36px 0 20px;color:var(--mute);font-size:13px}
+.live{position:absolute;left:-9999px}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:0}
+  .hero-grid>div:first-child{display:contents}
+  .hang{order:1;margin-top:26px}
+  .next{order:2}
+  .panel{overflow-x:auto}
+  .scatter{min-width:600px}
+  .cmp-top{grid-template-columns:1fr}
+  .brow{grid-template-columns:110px 1fr 90px}
+  .pc{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tag.reprint,dialog.drawer[open]{animation:none}
+  *{transition:none!important}
+}
 </style>
 </head>
 <body>
-<div class="w">
-<h1>Gaming Laptop Compare</h1>
-<p class="mut">Tap laptops to add or remove them. Move the sliders to match what matters to your friend.</p>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Find the right gaming laptop under ₹2 lakh</h1>
+      <p class="lede">Laptops, ranked for what you care about. Change an answer and the tag reprints.</p>
 
-<div class="chips" id="chips"></div>
+      <p class="q" id="q1">What will you use it for?</p>
+      <div class="chips" id="presets" role="group" aria-labelledby="q1"></div>
 
-<div class="card">
-<div class="row" style="margin-bottom:6px"><b>Budget</b><span class="mut sm">Laptops above the limit are crossed out</span></div>
-<label class="sm mut">Max price: <b id="bv" style="color:#fff"></b></label>
-<input type="range" id="budget" min="140000" max="200000" step="1000" value="200000">
+      <div class="budget">
+        <div class="row"><label for="budget">Most I will pay</label><span class="amt" id="budgetAmt"></span></div>
+        <input type="range" id="budget" min="140000" max="220000" step="1000" aria-describedby="budgetNote">
+        <div class="note" id="budgetNote">Laptops above this price are greyed out and left out of the ranking.</div>
+      </div>
+
+      <details class="fine" id="fine">
+        <summary>Fine-tune what matters</summary>
+        <div class="sliders" id="sliders"></div>
+      </details>
+
+      <div class="next" id="next" aria-live="polite"></div>
+    </div>
+    <div class="hang" id="hang" aria-live="polite"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="shelf-sec" aria-labelledby="h-shelf">
+    <h2 id="h-shelf">The shelf</h2>
+    <p class="lede">Tap Compare on up to four laptops, then open them side by side.</p>
+    <div class="tools">
+      <label>Sort by
+        <select id="sort">
+          <option value="fit">Best fit for me</option>
+          <option value="price">Price, lowest first</option>
+          <option value="speed">Game speed</option>
+          <option value="cores">CPU power</option>
+          <option value="battery">Battery</option>
+          <option value="weight">Lightest</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="hideOver"> Hide laptops over my budget</label>
+    </div>
+    <div class="shelf" id="shelf"></div>
+  </section>
+
+  <section id="charts" aria-labelledby="h-price">
+    <h2 id="h-price">Price against game speed</h2>
+    <p class="lede">Higher is faster, further left is cheaper. The best deals sit in the top left. Tap a dot for details.</p>
+    <div class="panel"><div id="scatter"></div>
+      <p class="note">Game speed is my estimate from graphics power in watts (Legion 5 = 100), not a benchmark. Faded dots are over your budget.</p></div>
+  </section>
+
+  <section aria-labelledby="h-bars">
+    <h2 id="h-bars">Any spec, ranked</h2>
+    <p class="lede">Pick a spec to see who is best. Striped bars mean we could not confirm the number.</p>
+    <div class="panel">
+      <div class="seg" id="metricSeg" role="group" aria-label="Choose a spec"></div>
+      <div id="bars"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-table">
+    <h2 id="h-table">Every spec</h2>
+    <div class="tabrow">
+      <div class="seg" id="tabs" role="group" aria-label="Spec group" style="margin:0"></div>
+      <label style="font-size:14px;font-weight:600"><input type="checkbox" id="diffAll"> Show only differences</label>
+    </div>
+    <div class="tw"><table id="tbl"></table></div>
+    <p class="note">Green is the best of the laptops under your budget. A “?” means unconfirmed, so check it in the shop.</p>
+  </section>
+
+  <section aria-labelledby="h-notes">
+    <h2 id="h-notes">Read before you buy</h2>
+    <div class="notes"><ul>
+      <li><b>Prices move daily.</b> Dell, OMEN and LOQ prices are from store tags (30 Nov to 10 Dec 2026). The others are from retailer listings and price trackers. Check the shop page before you pay.</li>
+      <li><b>Graphics power (watts)</b> decides how fast the same RTX 5060 runs. Numbers come from reviews and differ a little between sources. The OMEN 16, HyperX OMEN 15 and Predator are not confirmed.</li>
+      <li><b>OMEN 16 RAM:</b> the tag says 1 × 24 GB, which is one stick. That is slightly slower in games than two sticks.</li>
+      <li><b>HyperX OMEN 15:</b> HyperX is HP's new name for OMEN. Launch price was ₹1,49,999, but the 24 GB / 1 TB model now sells for ₹1.77 L to ₹2.1 L. I used Reliance's ₹1,92,490. Reviewers say its graphics run anywhere from 55 to 115 W.</li>
+      <li><b>Predator Helios Neo 16S AI:</b> I used the ₹1,74,999 launch price. Today it is unclear: ₹1.57 L, ₹1.75 L and ₹2.01 L listings were out of stock, and one tracker shows ₹2,11,013.</li>
+      <li><b>Core counts</b> come from chip specs as I know them. Confirm in the shop, especially the OMEN's exact chip.</li>
+      <li><b>Build scores</b> are my estimates from written reviews, not lab tests. Reviews of sister models are labelled.</li>
+      <li><b>Dell's refresh rate:</b> reviews say 120 Hz, but the tag does not say.</li>
+    </ul></div>
+  </section>
+  <footer>Made to help a friend choose. Not affiliated with any shop or brand. Game speed and build scores are estimates.</footer>
+</main>
+
+<div class="counter" id="counter" role="region" aria-label="Laptops on the counter">
+  <div class="in">
+    <span class="lab">On the counter</span>
+    <div class="its" id="counterItems"></div>
+    <button class="btn go" id="goCompare">Compare</button>
+    <button class="btn ghost" data-act="clearpins">Clear</button>
+  </div>
 </div>
 
-<h2>1 · What matters to you?</h2>
-<div class="card">
-<div class="sl" id="sliders"></div>
-<p class="sm mut" style="margin-bottom:0">Each score is 0–100 compared with the other laptops here. The ranking updates live.</p>
-</div>
-<div class="card" style="margin-top:12px"><div class="rank" id="rank"></div></div>
+<dialog id="detail" class="drawer" aria-labelledby="detailTitle"></dialog>
+<dialog id="compare" class="wide" aria-labelledby="cmpTitle"></dialog>
+<dialog id="lightbox" class="lb" aria-label="Photo"></dialog>
+<div class="live" id="live" role="status" aria-live="polite"></div>
 
-<h2>2 · The laptops: photos, build and reviews</h2>
-<div class="cg2" id="cards"></div>
-<p class="sm mut">Build scores are my own estimates from written reviews, not lab tests. I found the YouTube videos by searching for each exact model and could only see titles, not the content, so I can't promise each is the single "best" review. I picked the one that matches the chip and graphics card. Several reviews cover sister models (Omen 16 Slim, Legion 5 with other chips), so check the model name in each video.</p>
-
-<h2>3 · Graphics cards</h2>
-<div class="cg" id="gpu"></div>
-<p class="sm mut"><span class="tag est">estimate</span> Speed is my estimate from graphics power (watts), not a benchmark. Legion = 100. More watts = more speed from the same chip. All "5060" cards have 3328 cores; the "5050" has 2560.</p>
-
-<h2>4 · Processors</h2>
-<div class="cg" id="cpu"></div>
-
-<h2>5 · Every metric</h2>
-<div class="tabs" id="tabs"></div>
-<div class="tw"><table id="tbl"></table></div>
-<p class="sm mut">Green = best of the selected laptops. <span style="color:var(--warn)">Orange</span> = not confirmed, check in store.</p>
-
-<h2>6 · Notes</h2>
-<div class="card">
-<ul>
-<li><b>Prices:</b> Dell, OMEN and LOQ are from store price tags (30 Nov–10 Dec 2026). Legion is from the Reliance listing. They may have changed.</li>
-<li><b>OMEN RAM:</b> the tag says 1 × 24 GB, which is one stick. One stick is slightly slower in games than two.</li>
-<li><b>Graphics watts</b> come from reviews and differ a little between sources. The OMEN and the 5050 Dell are not confirmed.</li>
-<li><b>Core counts</b> are from the chip specs as I know them. Confirm in store, especially the OMEN's exact chip.</li>
-<li><b>HyperX OMEN 15:</b> HyperX is HP's new name for OMEN. This one was not in your photos. Launch price was ₹1,49,999, but the 24 GB / 1 TB RTX 5060 model now sells for ₹1.77 L to ₹2.1 L (Reliance ₹1,92,490). I used the Reliance price. Graphics power is assumed ~115 W, but reviewers say it ranges from 55 to 115 W by version, so confirm it. Battery size was not found.</li>
-<li><b>Predator Helios Neo 16S AI:</b> not seen in store. The price I used, ₹1,74,999, is the 2025 launch price. Today it is unclear: ₹1.57 L (Flipkart), ₹1.75 L (Croma) and ₹2.01 L (Amazon) were all out of stock on one page, and a tracker shows Flipkart at ₹2,11,013. Core counts, graphics power and weight are from reviews or memory, so confirm them.</li>
-<li><b>Dell's refresh rate:</b> reviews say 120 Hz, but the tag doesn't say.</li>
-</ul>
-</div>
-</div>
 <script src="app.js"></script>
+<script src="ui.js"></script>
 </body>
 </html>
