@@ -5,24 +5,24 @@ const L = [
    screen:15.3, res:'1920×1200', px:1920*1200, hz:165, nits:300, panel:'IPS', battery:80, weight:2.0, os:'Win 11 + Office 2024', conf:{tgp:1}},
   {id:'aw5060', name:'Dell AW 16 (RTX 5060)', short:'Dell AW16 5060', c:'#5aa2ff', price:160495, cpu:'Core 7 240H', cores:10, threads:16, maxGHz:5.2,
    gpu:'RTX 5060', cuda:3328, vram:8, tgp:80, speed:88, ram:32, ramNote:'DDR5', storage:1024,
-   screen:16, res:'2560×1600', px:2560*1600, hz:120, nits:300, panel:'2.5K anti-glare', battery:96, weight:2.5, os:'Win 11 + Office H&S', conf:{hz:0}},
-  {id:'omen', name:'HP OMEN 16', short:'HP OMEN 16', c:'#2fd08a', price:168995, cpu:'Core Ultra 7 H', cores:16, threads:16, maxGHz:5.1,
+   screen:16, res:'2560×1600', px:2560*1600, hz:120, nits:300, panel:'2.5K anti-glare', battery:96, weight:2.5, os:'Win 11 + Office H&S', conf:{}},
+  {id:'omen', name:'HP OMEN 16', short:'HP OMEN 16', c:'#2fd08a', price:168995, cpu:'Core Ultra 7 255H', cores:16, threads:16, maxGHz:5.1,
    gpu:'RTX 5060', cuda:3328, vram:8, tgp:80, speed:88, ram:24, ramNote:'DDR5-5600, 1 stick', storage:1024,
-   screen:16, res:null, px:null, hz:null, nits:null, panel:null, battery:null, weight:2.4, os:'Win 11 Home', conf:{tgp:0, weight:0, cpu:0}},
+   screen:16, res:'1920×1200', px:1920*1200, hz:165, nits:400, panel:'IPS, 100% sRGB', battery:83, weight:2.43, os:'Win 11 Home', conf:{tgp:0}},
   {id:'loq', name:'Lenovo LOQ 15', short:'LOQ 15', c:'#f5b73b', price:179999, cpu:'Ryzen 7 250', cores:8, threads:16, maxGHz:5.1,
    gpu:'RTX 5060', cuda:3328, vram:8, tgp:115, speed:97, ram:16, ramNote:'DDR5', storage:512,
    screen:15.6, res:'1920×1080', px:1920*1080, hz:144, nits:300, panel:'FHD anti-glare, sRGB', battery:60, weight:2.4, os:'Win 11 + Office 2024', conf:{tgp:0}},
   {id:'aw5050', name:'Dell AW 16 (RTX 5050)', short:'Dell AW16 5050', c:'#b58cff', price:149495, cpu:'Core 7 240H', cores:10, threads:16, maxGHz:5.2,
    gpu:'RTX 5050', cuda:2560, vram:8, tgp:null, speed:70, ram:16, ramNote:'DDR5', storage:1024,
-   screen:16, res:'2560×1600', px:2560*1600, hz:120, nits:300, panel:'2.5K anti-glare', battery:96, weight:2.5, os:'Win 11 + Office H&S', conf:{hz:0, tgp:0}},
+   screen:16, res:'2560×1600', px:2560*1600, hz:120, nits:300, panel:'2.5K anti-glare', battery:96, weight:2.5, os:'Win 11 + Office H&S', conf:{tgp:0}},
   // HyperX OMEN 15: not seen in store. Price = Reliance listing for the 24 GB/1 TB model (₹1,92,490). Launch price was ₹1,49,999.
   {id:'hx15', name:'HyperX OMEN 15 (RTX 5060)', short:'HyperX OMEN 15', c:'#ff7ac6', price:192490, cpu:'Core i7-14650HX', cores:16, threads:24, maxGHz:5.2,
    gpu:'RTX 5060', cuda:3328, vram:8, tgp:115, speed:97, ram:24, ramNote:'DDR5 (24 GB listing)', storage:1024,
-   screen:15.3, res:'2560×1600', px:2560*1600, hz:180, nits:500, panel:'IPS, 100% sRGB', battery:null, weight:2.4, os:'Windows 11', conf:{tgp:0, ram:0, storage:0, cores:0, threads:0, maxGHz:0, speed:0}},
+   screen:15.3, res:'2560×1600', px:2560*1600, hz:180, nits:500, panel:'IPS, 100% sRGB', battery:70, weight:2.21, os:'Windows 11', conf:{}},
   // Acer Predator Helios Neo 16S AI (PHN16S-71), RTX 5060. Not seen in store. Price = 2025 launch price on Amazon; now conflicting.
   {id:'phn', name:'Acer Predator Helios Neo 16S AI', short:'Predator 16S AI', c:'#38d6e8', price:174999, cpu:'Core Ultra 7 255HX', cores:20, threads:20, maxGHz:5.2,
    gpu:'RTX 5060', cuda:3328, vram:8, tgp:115, speed:97, ram:16, ramNote:'DDR5', storage:1024,
-   screen:16, res:'2560×1600', px:2560*1600, hz:165, nits:null, panel:'OLED (165–240 Hz by version)', battery:null, weight:2.3, os:'Windows 11 Home', conf:{tgp:0, cores:0, threads:0, maxGHz:0, hz:0, weight:0, price:0}}
+   screen:16, res:'2560×1600', px:2560*1600, hz:165, nits:null, panel:'OLED (165 or 240 Hz by version)', battery:76, weight:2.3, os:'Windows 11 Home', conf:{hz:0, price:0}}
 ];
 // "conf: {key:0}" = unconfirmed value
 
@@ -93,7 +93,7 @@ const M = [
 ];
 INFO.hx15 = {img:null, imgNote:'No photo for this one', build:5.5,
   buildText:'Material: aluminium lid, plastic everywhere else. Tom’s Hardware calls it “obvious cost-cutting” and says it flexes with minimal effort, twisting corner to corner. Another review says the middle of the keyboard tray bends while typing. LaptopMedia found the lid and deck flex under pressure but is fine for daily use.',
-  pros:['Sharpest, brightest screen here: 2.5K, 180 Hz, 500 nits','Strongest CPU on paper (16 cores, 24 threads)','24 GB RAM and 1 TB'], cons:['Flexy plastic body (lid is aluminium)','GPU power varies from 55 to 115 W by config, so confirm it','Battery size not found','Real price is ₹1.77 L to ₹2.1 L, not the ₹1.5 L launch price'],
+  pros:['Sharpest, brightest screen here: 2.5K, 180 Hz, 500 nits','Strongest CPU on paper (16 cores, 24 threads)','24 GB RAM and 1 TB'], cons:['Flexy plastic body (lid is aluminium)','GPU power varies from 55 to 115 W by config, so confirm it','Real price is ₹1.77 L to ₹2.1 L, not the ₹1.5 L launch price'],
   verdict:'Digit’s review tested the RTX 5050 version and called it “strong foundations, but pricey”. Tom’s Hardware: strong gaming performance, but obvious cost-cutting. A Polish reviewer tested the 115 W RTX 5060 version.',
   yt:{main:{t:'HP HyperX Omen RTX 5060 + i7-14650HX', u:YT+'uwK1ToTKTdc', n:'Same chip and GPU. Not the AMD version.'}, alt:{t:'HP OMEN : RTX 5060 + i7 14th Gen 14650HX – New 15 Games Tested', u:YT+'_ZBVzUt0PkE'}},
   read:[['Tom’s Hardware: HyperX Omen 15 review','https://www.tomshardware.com/laptops/gaming-laptops/hyperx-omen-15-review'],['Digit review (RTX 5050 version)','https://www.digit.in/reviews/laptops/hp-hyperx-omen-15-ga0028tx-review-strong-foundations-but-pricey.html'],['Business Standard: launch details','https://www.business-standard.com/technology/gadgets/hp-launches-hyperx-omen-15-gaming-laptop-with-nvidia-rtx-5060-price-specs-126012700477_1.html']]};

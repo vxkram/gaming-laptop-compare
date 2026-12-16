@@ -155,7 +155,7 @@ tbody th{font-weight:600;color:var(--mute);width:170px;background:#fff}
 tr.g th{background:var(--soft);color:var(--ink);font-family:var(--display);font-size:18px}
 td.best{background:var(--greenbg);color:var(--green);font-weight:700}
 td.q{color:#8A5A00}
-td.q:after{content:" ?"}
+td.q:after{content:" (unconfirmed)";font-weight:400;font-size:11px}
 .dotc{display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);margin-right:6px;vertical-align:-1px}
 .tabrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
 
@@ -224,7 +224,7 @@ footer{padding:36px 0 20px;color:var(--mute);font-size:13px}
       <h1>Find the right gaming laptop under ₹2 lakh</h1>
       <p class="lede">Laptops, ranked for what you care about. Change an answer and the tag reprints.</p>
 
-      <p class="q" id="q1">What will you use it for?</p>
+      <p class="q" id="q1">Pick what you will use it for</p>
       <div class="chips" id="presets" role="group" aria-labelledby="q1"></div>
 
       <div class="budget">
@@ -287,7 +287,7 @@ footer{padding:36px 0 20px;color:var(--mute);font-size:13px}
       <label style="font-size:14px;font-weight:600"><input type="checkbox" id="diffAll"> Show only differences</label>
     </div>
     <div class="tw"><table id="tbl"></table></div>
-    <p class="note">Green is the best of the laptops under your budget. A “?” means unconfirmed, so check it in the shop.</p>
+    <p class="note">Green is the best of the laptops under your budget. “Unconfirmed” means the number is not published or sources disagree, so check it in the shop.</p>
   </section>
 
   <section aria-labelledby="h-notes">

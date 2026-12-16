@@ -332,9 +332,9 @@ function renderBars() {
   known.sort((a, b) => dir === 'hi' ? b[key] - a[key] : a[key] - b[key]);
   const vals = known.map(l => l[key]), max = Math.max(...vals), min = Math.min(...vals);
   const w = l => dir === 'hi' ? Math.max(6, l[key] / max * 100) : Math.max(6, min / l[key] * 100);
-  $('#bars').innerHTML = known.map((l, i) => `<button class="brow ${inBudget(l) ? '' : 'over'}" data-act="detail" data-id="${l.id}"><span class="nm">${i === 0 ? '★ ' : ''}${esc(l.short)}</span><span class="bar"><i style="width:${w(l)}%;background:${l.c}"></i></span><span class="v">${esc(fmt(l[key]))}${(l.conf && l.conf[key] === 0) ? ' ?' : ''}</span></button>`).join('') +
+  $('#bars').innerHTML = known.map((l, i) => `<button class="brow ${inBudget(l) ? '' : 'over'}" data-act="detail" data-id="${l.id}"><span class="nm">${i === 0 ? '★ ' : ''}${esc(l.short)}</span><span class="bar"><i style="width:${w(l)}%;background:${l.c}"></i></span><span class="v">${esc(fmt(l[key]))}${(l.conf && l.conf[key] === 0) ? ' (unconfirmed)' : ''}</span></button>`).join('') +
     unk.map(l => `<button class="brow unk" data-act="detail" data-id="${l.id}"><span class="nm">${esc(l.short)}</span><span class="bar"></span><span class="v">not confirmed</span></button>`).join('') +
-    `<p class="note">${dir === 'lo' ? 'Lower is better. ' : ''}★ marks the best. A “?” means the number is unconfirmed.</p>`;
+    `<p class="note">${dir === 'lo' ? 'Lower is better. ' : ''}★ marks the best. “Unconfirmed” means the number is not published or sources disagree.</p>`;
 }
 function renderTable() {
   const groups = ['All', ...new Set(M.map(m => m[0]))];
