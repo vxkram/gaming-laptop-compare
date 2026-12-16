@@ -117,5 +117,17 @@ const WEB = {};
 const MAT = {legion:'Aluminium lid, plastic base', aw5060:'Aluminium + plastic (reviews differ)', aw5050:'Aluminium + plastic (reviews differ)', omen:'Mostly plastic', loq:'All plastic (PC-ABS)', hx15:'Aluminium lid, plastic body, flexy', phn:'Not confirmed (slim, reviews say well built)'};
 L.forEach(l => { l.web = WEB[l.id]; l._mat = MAT[l.id]; });
 BUY.phn = [['Smartprix: compare Flipkart, Croma, Amazon (all out of stock there)','https://www.smartprix.com/laptops/acer-predator-helios-neo16s-ai-phn16s-71-ppd1vfujbmbl'],['Price history (Flipkart ₹2,11,013 on 15 Dec)','https://pricehistory.app/p/acer-predator-helios-neo-16s-ai-intel-57YQiHyp'],['Launch details (₹1,74,999 on Amazon at launch)','https://techstoriesindia.in/2025/07/acer-predator-helios-neo-16s-phn16s-71-amazon-india-price-specs/']];
+
+// Availability, from listings seen in search results on 16 Dec 2026. Live stock was not checked on the retailer pages.
+const AVAIL = {
+  legion:{k:'ok', t:'Listed at 3 sites', d:'Reliance Digital (the store you visited), Amazon.in and Flipkart all had a listing.'},
+  aw5060:{k:'ok', t:'Listed at 3 sites', d:'Reliance Digital, Dell India and Amazon.in all had a listing.'},
+  omen:{k:'ok', t:'Listed at 4 sites', d:'Reliance Digital, HP India, Vijay Sales and Amazon.in all had a listing.'},
+  loq:{k:'ok', t:'Listed at 3 sites', d:'Lenovo India, Amazon.in and Flipkart had a listing. The 1 TB version (83JE01F0IN) was out of stock on Amazon.in.'},
+  aw5050:{k:'part', t:'Listed at 2 sites', d:'Reliance Digital and Flipkart had a listing. Vijay Sales showed it out of stock.'},
+  hx15:{k:'part', t:'Listed at 2 sites', d:'Reliance Digital (shown in stock) and Flipkart had a listing. Vijay Sales showed it out of stock.'},
+  phn:{k:'none', t:'Out of stock on every listing found', d:'Flipkart, Croma and Amazon.in all showed it out of stock, and it was not seen in a shop. I could not confirm it is still being made, so ask a shop before you plan around it.'}
+};
+const AVAIL_NOTE = 'Based on listings seen in search results on 16 Dec 2026. I could not open the shop pages to check live stock, so open the link or call the shop before you travel.';
 L.forEach(l => { l._ppp = l.price / l.speed; Object.assign(l, INFO[l.id]); l.buy = BUY[l.id]; });
 

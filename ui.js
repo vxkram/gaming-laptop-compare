@@ -148,6 +148,7 @@ function renderShelf() {
       <div class="bd">
         <h3>${esc(l.name)}</h3>
         <div class="price">${inr(l.price)}${over ? '<small>over your budget</small>' : ''}</div>
+        <span class="stock ${AVAIL[l.id].k}">${esc(AVAIL[l.id].t)}</span>
         <dl class="facts">
           <div><dt>Graphics</dt><dd>${l.tgp ? l.tgp + ' W ' : ''}${esc(l.gpu)}</dd></div>
           <div><dt>Processor</dt><dd>${l.cores} cores, ${l.threads} threads</dd></div>
@@ -211,6 +212,8 @@ function openDetail(id, keep) {
     <h4 class="sec">Read a review</h4>
     <div class="links">${l.read.map(r => `<a href="${esc(r[1])}" target="_blank" rel="noopener noreferrer">${esc(r[0])}</a>`).join('')}</div>
     <h4 class="sec">Where to buy</h4>
+    <span class="stock ${AVAIL[l.id].k}">${esc(AVAIL[l.id].t)}</span>
+    <p class="stockd">${esc(AVAIL[l.id].d)}</p><p class="stockn">${esc(AVAIL_NOTE)}</p>
     <div class="links">${l.buy.map(b => `<a class="buy" href="${esc(b[1])}" target="_blank" rel="noopener noreferrer">${esc(b[0])}</a>`).join('')}</div>
     <p class="note">Stock and prices change daily. Open the page to confirm.</p>
   </div>`;
