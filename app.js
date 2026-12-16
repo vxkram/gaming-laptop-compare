@@ -18,7 +18,11 @@ const L = [
   // HyperX OMEN 15: not seen in store. Price = Reliance listing for the 24 GB/1 TB model (₹1,92,490). Launch price was ₹1,49,999.
   {id:'hx15', name:'HyperX OMEN 15 (RTX 5060)', short:'HyperX OMEN 15', c:'#ff7ac6', price:192490, cpu:'Core i7-14650HX', cores:16, threads:24, maxGHz:5.2,
    gpu:'RTX 5060', cuda:3328, vram:8, tgp:115, speed:97, ram:24, ramNote:'DDR5 (24 GB listing)', storage:1024,
-   screen:15.3, res:'2560×1600', px:2560*1600, hz:180, nits:500, panel:'IPS, 100% sRGB', battery:null, weight:2.4, os:'Windows 11', conf:{tgp:0, ram:0, storage:0, cores:0, threads:0, maxGHz:0, speed:0}}
+   screen:15.3, res:'2560×1600', px:2560*1600, hz:180, nits:500, panel:'IPS, 100% sRGB', battery:null, weight:2.4, os:'Windows 11', conf:{tgp:0, ram:0, storage:0, cores:0, threads:0, maxGHz:0, speed:0}},
+  // Acer Predator Helios Neo 16S AI (PHN16S-71), RTX 5060. Not seen in store. Price = 2025 launch price on Amazon; now conflicting.
+  {id:'phn', name:'Acer Predator Helios Neo 16S AI', short:'Predator 16S AI', c:'#38d6e8', price:174999, cpu:'Core Ultra 7 255HX', cores:20, threads:20, maxGHz:5.2,
+   gpu:'RTX 5060', cuda:3328, vram:8, tgp:115, speed:97, ram:16, ramNote:'DDR5', storage:1024,
+   screen:16, res:'2560×1600', px:2560*1600, hz:165, nits:null, panel:'OLED (165–240 Hz by version)', battery:null, weight:2.3, os:'Windows 11 Home', conf:{tgp:0, cores:0, threads:0, maxGHz:0, hz:0, weight:0, price:0}}
 ];
 // "conf: {key:0}" = unconfirmed value
 
@@ -93,6 +97,12 @@ INFO.hx15 = {img:null, imgNote:'No photo for this one', build:5.5,
   verdict:'Digit’s review tested the RTX 5050 version and called it “strong foundations, but pricey”. Tom’s Hardware: strong gaming performance, but obvious cost-cutting. A Polish reviewer tested the 115 W RTX 5060 version.',
   yt:{main:{t:'HP HyperX Omen RTX 5060 + i7-14650HX', u:YT+'uwK1ToTKTdc', n:'Same chip and GPU. Not the AMD version.'}, alt:{t:'HP OMEN : RTX 5060 + i7 14th Gen 14650HX – New 15 Games Tested', u:YT+'_ZBVzUt0PkE'}},
   read:[['Tom’s Hardware: HyperX Omen 15 review','https://www.tomshardware.com/laptops/gaming-laptops/hyperx-omen-15-review'],['Digit review (RTX 5050 version)','https://www.digit.in/reviews/laptops/hp-hyperx-omen-15-ga0028tx-review-strong-foundations-but-pricey.html'],['Business Standard: launch details','https://www.business-standard.com/technology/gadgets/hp-launches-hyperx-omen-15-gaming-laptop-with-nvidia-rtx-5060-price-specs-126012700477_1.html']]};
+INFO.phn = {img:null, imgNote:'No photo for this one', build:7,
+  buildText:'Material not confirmed. Reviewers call it very well built and one of the thinnest 16-inch gaming bodies (about 18.9 mm), so expect a slim, light chassis. I found no test of flex or lid strength.',
+  pros:['OLED screen, praised by reviewers','Strong 20-core CPU','Slim and light (~2.3 kg)','RTX 5060 measured near 115 W in one review'], cons:['Fans loud in turbo mode','Battery modest, size not found','Some bloatware, no webcam shutter','Price unclear: ₹1.57 L to ₹2.11 L, mostly out of stock'],
+  verdict:'LaptopMedia: “OLED stunner, performance underdog”. One 2025 review measured the 5060 at a healthy 115 W. Reviews also cover the Ultra 9 and RTX 5050 versions, so check the model.',
+  yt:{main:{t:'ACER PREDATOR HELIOS NEO 16S AI RTX 5060 + ULTRA 7 255HX', u:YT+'S1TgMGHYvRk', n:'Same chip and GPU.'}, alt:{t:'Acer Helios Neo 16S – Thin & Premium, But at What Cost?', u:YT+'tgmL9hPDf00'}},
+  read:[['LaptopMedia review','https://laptopmedia.com/review/acer-predator-helios-neo-16s-ai-phn16s-71-review-oled-stunner-performance-underdog/'],['Notebookcheck: Helios Neo 16S AI (RTX 5060)','https://www.notebookcheck.net/Acer-Predator-Helios-Neo-16S-AI-PHN16S-71-RTX-5060.1188572.0.html']]};
 const R = 'https://www.reliancedigital.in/product/';
 const BUY = {
   legion:[['Reliance Digital (₹1,73,990)',R+'lenovo-legion5-15irx10-83ly00ncin-standard-laptop-intel-core-i7-13650hx16-gb1-tb-ssd8-gb-nvidia-geforce-rtx-5060windows-11-homemsoffice-home-2024-lenovo-ai-nowwuxga-3886-cm-153-inch-eclipse-black-mocu25-10045051'],['Amazon.in (variant with warranty)','https://www.amazon.in/Lenovo-i7-13650HX-Warranty-Accidental-Protection/dp/B0H7C3NSYH'],['Flipkart (~₹2,09,890)','https://www.flipkart.com/lenovo-legion-5-intel-core-i7-13650hx-16-gb-1-tb-ssd-windows-11-home-8-gb-graphics-nvidia-geforce-rtx-5060-15irx10-gaming-laptop/p/itm40a64dc7cfaed']],
@@ -104,8 +114,9 @@ const BUY = {
 BUY.hx15 = [['Reliance Digital (₹1,92,490, listed in stock)','https://www.reliancedigital.in/product/hp-omen-15-hyperx-15-ga0005tx-gaming-laptop-14th-gen-intel-core-i7-14650hx24-gb1-tb-ssd8-gb-nvidia-geforce-rtx-5060windows-11-homems-office-home-202425k-389-cm-153-inch-shadow-black-black-chrome-logo-mmw0sy-9988279'],['Flipkart (₹1,76,990 after offers)','https://www.flipkart.com/hp-hyperx-omen-intel-core-i7-14th-gen-14650-hx-24-gb-1-tb-ssd-windows-11-home-8-gb-graphics-nvidia-geforce-rtx-5060-15ga0005tx-gaming-laptop/p/itm0eff8c6ef94a7'],['Vijay Sales (₹1,99,490, out of stock)','https://www.vijaysales.com/p/258691/hp-hyperx-omen-gaming-laptop-14th-gen-intel-core-i7-24gb-ram-1tb-ssd-15-3-inch-38-86-cm-diagonal-2-5k-display-8gb-nvidia-geforce-rtx-5060-graphics-windows-11-15-ga0005tx'],['HP India (₹2,11,499)','https://www.hp.com/in-en/shop/listings/laptops?formfactor=notebook&graphics=nvidia-geforce-rtx-5060&segment=gaming']];
 // Product / review photos from the web (credit shown on each). Sister models are labelled as such.
 const WEB = {};
-const MAT = {legion:'Aluminium lid, plastic base', aw5060:'Aluminium + plastic (reviews differ)', aw5050:'Aluminium + plastic (reviews differ)', omen:'Mostly plastic', loq:'All plastic (PC-ABS)', hx15:'Aluminium lid, plastic body, flexy'};
+const MAT = {legion:'Aluminium lid, plastic base', aw5060:'Aluminium + plastic (reviews differ)', aw5050:'Aluminium + plastic (reviews differ)', omen:'Mostly plastic', loq:'All plastic (PC-ABS)', hx15:'Aluminium lid, plastic body, flexy', phn:'Not confirmed (slim, reviews say well built)'};
 L.forEach(l => { l.web = WEB[l.id]; l._mat = MAT[l.id]; });
+BUY.phn = [['Smartprix: compare Flipkart, Croma, Amazon (all out of stock there)','https://www.smartprix.com/laptops/acer-predator-helios-neo16s-ai-phn16s-71-ppd1vfujbmbl'],['Price history (Flipkart ₹2,11,013 on 15 Dec)','https://pricehistory.app/p/acer-predator-helios-neo-16s-ai-intel-57YQiHyp'],['Launch details (₹1,74,999 on Amazon at launch)','https://techstoriesindia.in/2025/07/acer-predator-helios-neo-16s-phn16s-71-amazon-india-price-specs/']];
 L.forEach(l => { l._ppp = l.price / l.speed; Object.assign(l, INFO[l.id]); l.buy = BUY[l.id]; });
 
 const state = {on:new Set(L.map(l=>l.id)), budget:200000, tab:'All', w:{game:5,work:3,mem:3,screen:3,body:3,build:3,value:4}};
